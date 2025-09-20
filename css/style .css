@@ -1,0 +1,79 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>/* أساسي */
+:root{
+  --primary:#0d6efd;
+  --dark:#0b2a47;
+}
+body{
+  font-family: 'Arial', sans-serif;
+  background:#f7f9fb;
+  color:#222;
+  line-height:1.5;
+}
+
+/* Header */
+header{ box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+
+/* Slider */
+.slider{ height:420px; position:relative; }
+.slider img.slide{ width:100%; height:420px; object-fit:cover; display:block; transition:opacity .6s ease; position:absolute; left:0; top:0; }
+.slider img.slide.d-none{ opacity:0; z-index:1; display:block; }
+.slider img.slide.active{ opacity:1; z-index:2; display:block; }
+.slider-caption{ right:2rem; bottom:1.5rem; background:rgba(0,0,0,0.45); padding:12px 16px; border-radius:8px; max-width:60%; }
+
+/* Cards */
+.card-img-top{ height:200px; object-fit:cover; }
+
+/* Footer */
+footer{ background:var(--dark); color:#fff; }
+
+/* WowSlider nav dots */
+.wowslider-nav{ margin-top:10px; }
+.wowslider-nav .dot{ display:inline-block; width:12px; height:12px; margin:4px; border-radius:50%; background:#c7c7c7; cursor:pointer; }
+.wowslider-nav .dot.active{ background:var(--primary); }
+
+/* Responsive */
+@media(max-width:768px){
+  .slider{ height:260px; }
+  .slider img.slide{ height:260px; }
+  .slider-caption{ max-width:90%; right:1rem; bottom:1rem; font-size:0.95rem; }
+  .card-img-top{ height:140px; }
+}<style>/* أساسي */
+:root{
+  --primary:#0d6efd;
+  --dark:#0b2a47;
+}
+body{
+  font-family: 'Arial', sans-serif;
+  background:#f7f9fb;
+  color:#222;
+  line-height:1.5;
+}
+
+/* Header */
+header{ box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+
+/* Slider */
+.slider{ height:420px; position:relative; }
+.slider img.slide{ width:100%; height:420px; object-fit:cover; display:block; transition:opacity .6s ease; position:absolute; left:0; top:0; }
+.slider img.slide.d-none{ opacity:0; z-index:1; display:block; }
+.slider img.slide.active{ opacity:1; z-index:2; display:block; }
+.slider-caption{ right:2rem; bottom:1.5rem; background:rgba(0,0,0,0.45); padding:12px 16px; border-radius:8px; max-width:60%; }
+
+/* Cards */
+.card-img-top{ height:200px; object-fit:cover; }
+
+/* Footer */
+footer{ background:var(--dark); color:#fff; }
+
+/* WowSlider nav dots */
+.wowslider-nav{ margin-top:10px; }
+.wowslider-nav .dot{ display:inline-block; width:12px; height:12px; margin:4px; border-radius:50%; background:#c7c7c7; cursor:pointer; }
+.wowslider-nav .dot.active{ background:var(--primary); }
+
+/* Responsive */
+@media(max-width:768px){
+  .slider{ height:260px; }
+  .slider img.slide{ height:260px; }
+  .slider-caption{ max-width:90%; right:1rem; bottom:1rem; font-size:0.95rem; }
+  .card-img-top{ height:140px; }
+}</style>
